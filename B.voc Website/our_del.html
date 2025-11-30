@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2023-2026 Batch - Software Developers</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background-color: #121212;
+        color: #fff;
+    }
+
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #004d40;
+        padding: 0 40px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 80px;
+        z-index: 1000;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    .navbar .logo {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .navbar .logo-img {
+        width: 60px;
+        height: auto;
+    }
+
+    .navbar .logo span {
+        font-size: 1.1rem;
+        font-weight: bold;
+        color: #fff;
+    }
+
+    .navbar .menu a {
+        color: #fff;
+        margin-left: 30px;
+        padding-right: 80px;
+        text-decoration: none;
+        font-weight: 500;
+        line-height: 80px;
+    }
+
+    .navbar .menu a:hover {
+        text-decoration: underline;
+    }
+
+    footer {
+        background-color: #004d40;
+        color: white;
+        text-align: center;
+        padding: 20px 0;
+        margin-top: 50px;
+    }
+
+    
+.title-wrapper {
+    display: flex;            
+    flex-direction: column;    
+    align-items: center;      
+    text-align: center;        
+    margin-bottom: 40px;
+}
+
+
+h2.section-title {
+    color: #00bfa5;
+    font-size: 2rem;
+    margin: 0;
+}
+
+
+h2.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: #00bfa5;
+    margin: 10px auto 0;     
+    border-radius: 2px;
+}
+
+
+p.quote {
+    font-style: italic;
+    color: #ccc;
+    margin: 10px 0 0 0;
+    font-size: 1.1rem;
+}
+
+  
+  
+
+  
+    #batch {
+        max-width: 900px;
+        margin: 120px auto 50px auto;
+        padding: 0 20px;
+        position: relative;
+    }
+
+    #batch::before {
+        content: '';
+        position: absolute;
+        left: 50%;
+        top: 120px; 
+        transform: translateX(-50%);
+        width: 4px;
+        height: calc(100% - 120px);
+        background: #00bfa5;
+        border-radius: 2px;
+    }
+
+    .batch-member {
+        position: relative;
+        width: 45%;
+        padding: 20px 30px;
+        margin-bottom: 70px;
+        background: rgba(0,191,165,0.1);
+        border-radius: 8px;
+        box-sizing: border-box;
+    }
+
+    
+    .batch-member:nth-child(odd) { left: 0; }
+    .batch-member:nth-child(even) { left: 55%; }
+
+    .batch-member::before {
+        content: '';
+        position: absolute;
+        top: 30px;
+        width: 20px;
+        height: 20px;
+        background: #00bfa5;
+        border-radius: 50%;
+        border: 3px solid #121212;
+        z-index: 1;
+    }
+    .batch-member:nth-child(odd)::before { right: -10px; }
+    .batch-member:nth-child(even)::before { left: -10px; }
+
+    .batch-member img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #00bfa5;
+        margin-bottom: 10px;
+    }
+
+    .batch-member .info h3 {
+        margin: 0;
+        color: #00bfa5;
+    }
+
+    .batch-member .info span.nickname {
+        display: block;
+        font-style: italic;
+        color: #ccc;
+        margin-bottom: 10px;
+    }
+
+    .batch-member .info p {
+        text-align: justify;
+        line-height: 1.6;
+        color: #eee;
+    }
+
+    
+    .card-section {
+        max-width: 900px;
+        margin: 50px auto;
+        padding: 0 20px;
+    }
+
+    .card {
+        background: rgba(0,191,165,0.1);
+        border: 2px solid #00bfa5;
+        border-radius: 8px;
+        padding: 20px;
+        margin-bottom: 30px;
+    }
+
+    .card h3 {
+        color: #00bfa5;
+        margin-top: 0;
+    }
+
+    .card p {
+        color: #eee;
+        line-height: 1.6;
+        margin: 10px 0;
+    }
+
+  
+    .faculty-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .faculty-card {
+        width: 250px;
+        background: rgba(0,191,165,0.1);
+        border: 2px solid #00bfa5;
+        border-radius: 8px;
+        padding: 15px;
+        text-align: center;
+    }
+
+    .faculty-card img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #00bfa5;
+        margin-bottom: 10px;
+    }
+
+    .faculty-card h4 {
+        color: #00bfa5;
+        margin: 5px 0;
+    }
+
+    .faculty-card p {
+        color: #ccc;
+        font-style: italic;
+        margin: 5px 0;
+    }
+
+
+    @media (max-width: 768px) {
+        #batch::before { left: 8px; top: 120px; }
+        .batch-member { width: 100%; padding-left: 60px; padding-right: 20px; margin-bottom: 50px; }
+        .batch-member:nth-child(even) { left: 0; border-left: 4px solid #00bfa5; }
+        .batch-member::before { left: 0; }
+        .faculty-grid { flex-direction: column; align-items: center; }
+    }
+</style>
+</head>
+<body>
+
+
+<div class="navbar">
+    <div class="logo">
+        <img src="image/logo.png" alt="IGNTU Logo" class="logo-img">
+        <span>IGNTU - Vocational Education</span>
+    </div>
+    <div class="menu">
+        <a href="index.html">Home</a>
+    </div>
+</div>
+
+
+<section id="batch">
+    <div class="title-wrapper">
+        <h2 class="section-title">2023-2026 Batch - Software Developers</h2>
+        <p class="quote">"The future belongs to those who learn continuously and innovate endlessly."</p>
+    </div>
+
+   
+    <div class="batch-member">
+        <img src="image/Amar (2).jpg" alt="AMARNATH KUAMR">
+        <div class="info">
+            <h3>AMARNATH KUMAR</h3>
+            <span class="nickname">Nickname: Amar</span>
+            <p>Amar specializes in front-end development and enjoys working on creative web projects. Known for his problem-solving skills and dedication to team success.</p>
+        </div>
+    </div>
+    <div class="batch-member">
+        <img src="image/student2.jpg" alt="Priya Sharma">
+        <div class="info">
+            <h3>AMIT CHAUHAN</h3>
+            <span class="nickname">Nickname: Kartik</span>
+            <p>Kartik focuses on back-end development and database management. She is passionate about building scalable and efficient applications for real-world problems.</p>
+        </div>
+    </div>
+    <div class="batch-member">
+        <img src="image/student3.jpg" alt="Rohit Verma">
+        <div class="info">
+            <h3>SINTU KUMAR</h3>
+            <span class="nickname">Nickname: </span>
+            <p>Sintu is an expert in Java programming and enjoys exploring new technologies. He actively contributes to team projects with innovative solutions.</p>
+        </div>
+    </div>
+    <div class="batch-member">
+        <img src="image/abhi.jpg" alt="Neha Singh">
+        <div class="info">
+            <h3>Abhishek Singh Baghel</h3>
+            <span class="nickname">Nickname: Baghel</span>
+            <p>Abhishek specializes in full-stack development and UI/UX design. Her creativity and design skills enhance the visual appeal of all team projects.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="card-section">
+    <h2 class="section-title">Batch Memories</h2>
+    <div class="card">
+        <h3>Welcome Party 2023</h3>
+        <p>The batch had a grand welcome party where students and faculty interacted for the first time. Many fun events and activities made it memorable.</p>
+    </div>
+    <div class="card">
+        <h3>HIGH LEVEL SINDOOR INTERNSHIP 2025</h3>
+        <p>Our batch participated inHIGH LEVEL SINDOOR INTERNSHIP  and develop a  for innovative software projects, showing teamwork and creativity.</p>
+    </div>
+</section>
+
+
+<section class="card-section">
+    <h2 class="section-title">Batch Achievements</h2>
+    <div class="card">
+        <h3>Top Coding Awards</h3>
+        <p>Several students received accolades in programming contests at university, highlighting their technical skills.</p>
+    </div>
+    <div class="card">
+        <h3>Open Source Contributions</h3>
+        <p>Members of the batch contributed to multiple open-source projects, showcasing talent and collaboration beyond academics.</p>
+    </div>
+</section>
+
+
+<section class="card-section">
+    <h2 class="section-title">Faculty Details</h2>
+    <div class="faculty-grid">
+        <div class="faculty-card">
+            <img src="image/kp.jpg" alt="Dr. Rajesh Singh">
+            <h4>Dr. Kamlesh Kumar Pandey</h4>
+            <p> Assistent Professor</p>
+            <p>Specialization:Programming Language</p>
+        </div>
+        <div class="faculty-card">
+            <img src="image/faculty2.jpg" alt="Prof. Meena Sharma">
+            <h4>Mr.Anurag Singh</h4>
+            <p>Assistent Professor</p>
+            <p>Specialization: Database Systems</p>
+        </div>
+        <div class="faculty-card">
+            <img src="image/hv.jpg" alt="Dr. Vikram Patel">
+            <h4>Mr. Harish Vishwakarma</h4>
+            <p>Assistent Professor</p>
+            <p>Specialization: Android Development</p>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    &copy; 2025 IGNTU - Vocational Education | All Rights Reserved
+</footer>
+
+</body>
+</html>

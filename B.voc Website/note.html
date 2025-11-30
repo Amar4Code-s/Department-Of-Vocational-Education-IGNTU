@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notes - IGNTU Vocational Education</title>
+
+<style>
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #00796b;
+    padding: 10px 20px;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    height: 60px;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.navbar .logo span {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.navbar .menu a {
+    color: white;
+    margin: 0 8px;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 12px;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.navbar .menu a:hover {
+    background-color: #004d40;
+}
+
+
+.menu-bar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+}
+
+.menu-bar ul li {
+    position: relative;
+}
+
+.menu-bar ul li a {
+    color: white;
+    padding: 10px 12px;
+    display: block;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-bar ul li a:hover {
+    background-color: #004d40;
+}
+
+.menu-bar ul li ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    background-color: #00796b;
+    min-width: 170px;
+    border-radius: 5px;
+}
+
+.menu-bar ul li.active > ul {
+    display: block;
+}
+
+
+.content {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content h1 {
+    text-align: center;
+    color: #004d40;
+    margin-bottom: 25px;
+}
+
+
+.notes-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.note-card {
+    background-color: white;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 3px 9px rgba(0,0,0,0.12);
+}
+
+.note-card a {
+    text-decoration: none;
+    color: #00796b;
+    font-weight: bold;
+}
+
+.note-card a:hover {
+    color: #004d40;
+}
+
+
+.footer {
+    background-color: #00796b;
+    color: white;
+    text-align: center;
+    padding: 20px 10px;
+    margin-top: auto;   
+}
+</style>
+</head>
+<body>
+
+
+<div class="navbar">
+    <div class="logo">
+        <img src="image/logo.png" alt="IGNTU Logo">
+        <span>IGNTU - Vocational Education</span>
+    </div>
+
+    <div class="menu">
+        <a href="index.html">Home</a>
+        <a href="#journey">Journey</a>
+    </div>
+
+    <div class="menu-bar">
+        <ul>
+            <li class="menu-item">
+                <a href="#" class="dropdown-toggle">Notes</a>
+                <ul>
+                    <li><a href="#sem1">Sem 1</a></li>
+                    <li><a href="#sem2">Sem 2</a></li>
+                    <li><a href="#sem3">Sem 3</a></li>
+                    <li><a href="#sem4">Sem 4</a></li>
+                    <li><a href="#sem5">Sem 5</a></li>
+                    <li><a href="#sem6">Sem 6</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+</div>
+
+
+
+<div id="sem1" class="content">
+    <h1>Semester 1 Notes</h1>
+    <div class="notes-section">
+        <div class="note-card"><a href="#">Professional Communication (SD-101)</a></div>
+        <div class="note-card"><a href="#">Basic Of Computer Hardware&Software(SD-102)</a></div>
+        <div class="note-card"><a href="#">Programming Designing With C(SD-103)</a></div>
+         <div class="note-card"><a href="#">Professional Communication Lab(SD-104)</a></div>
+        <div class="note-card"><a href="#" target="_blank">Computer Application Lab(SDL-105)</a></div>
+        <div class="note-card"><a href="#">C Programming Lab(SDL-106)</SDL-106></a></div>
+        <div class="note-card"><a href="#">End Semester Project I(SDL-107)</SDL-106></a></div>
+
+    </div>
+</div>
+
+
+<div id="sem2" class="content">
+    <h1>Semester 2 Notes</h1>
+    <div class="notes-section">
+        <div class="note-card"><a href="#">Environmental Studies(SD-201)</a></div>
+        <div class="note-card"><a href="#">Database Management Sytsem(SD-202)</a></div>
+        <div class="note-card"><a href="#">Object Oriented Methodology with C++(SD-203)</a></div>
+        <div class="note-card"><a href="#">Computer Hardware and Maintenance Lab(SDL-204)</a></div>
+        <div class="note-card"><a href="#">DBMS LAB(SDL-205)</a></div>
+        <div class="note-card"><a href="#">C++ LAB(SDL-206)</a></div>
+        <div class="note-card"><a href="#">END semester Project II(SDL-207)</a></div>
+
+    </div>
+</div>
+
+
+<div id="sem3" class="content">
+    <h1>Semester 3 Notes</h1>
+    <div class="notes-section">
+        <div class="note-card"><a href="#">Life Skill Management (SD-301)</a></div>
+        <div class="note-card"><a href="#">Front End Development(SD-302)</a></div>
+        <div class="note-card"><a href="#">Web Development using PHP and MYSQL(SD-303)</a></div>
+        <div class="note-card"><a href="#">UI Design Lab(SDL-304)</a></div>
+        <div class="note-card"><a href="#">Front End Lab(SDL-305)</a></div>
+        <div class="note-card"><a href="#">PHP with MYSQL Lab(SDL-306)</a></div>
+        <div class="note-card"><a href="#">End SEM Project III(SDL-307)</a></div>
+        
+    </div>
+</div>
+
+
+<div id="sem4" class="content">
+    <h1>Semester 4 Notes</h1>
+    <div class="notes-section">
+        <div class="note-card"><a href="#">Financial Accounting(SD-401)</a></div>
+        <div class="note-card"><a href="CORE_JAVA_NOTES.pdf">Advance JAva Programming(SD-402)</a></div>
+        <div class="note-card"><a href="#">Android Application Development(SD-403)</a></div>
+        <div class="note-card"><a href="#">UX Lab(SDL-404)</a></div>
+        <div class="note-card"><a href="#">Java Lab(SDL-405)</a></div>
+        <div class="note-card"><a href="#">Android Apllication LAb(SDL-406)</a></div>
+        <div class="note-card"><a href="#">End SEM Project IV(SDL-407)</a></div>
+
+    </div>
+</div>
+
+
+<div id="sem5" class="content">
+    <h1>Semester 5 Notes</h1>
+    <div class="notes-section">
+        <div class="note-card"><a href="#">Start-up MAnagement (SD-501)</a></div>
+        <div class="note-card"><a href="#">System Analysis(SD-502)</a></div>
+        <div class="note-card"><a href="#">Application Development With Python(SD-503)</a></div>
+        <div class="note-card"><a href="#">.NET Apllication Development Lab(SDL-504)</a></div>
+        <div class="note-card"><a href="#">Python Lab(SDL-505)</a></div>
+        <div class="note-card"><a href="#">Industrial Training (SDL-506)</a></div>
+        <div class="note-card"><a href="#">Minor Project(SDL- 507)</a></div>
+
+    </div>
+</div>
+
+
+<div id="sem6" class="content">
+    <h1>Semester 6 Notes</h1>
+    <div class="notes-section">
+        <div class="note-card"><a href="#">Entrepreneurship and Skill Development(SD-601)</a></div>
+        <div class="note-card"><a href="#">IT infrastructure Management (SD-602)</a></div>
+        <div class="note-card"><a href="#">Major Project(SDL-603)</a></div>
+    </div>
+</div>
+
+
+
+<div class="footer">
+    &copy; 2025 IGNTU Vocational Education. All rights reserved.
+</div>
+
+
+<script>
+document.querySelectorAll('.dropdown-toggle').forEach(item => {
+    item.addEventListener('click', function(e) {
+        this.parentElement.classList.toggle('active');
+    });
+});
+</script>
+
+</body>
+</html>
